@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "seq": 1,
+  "seq": 2,
   "disabledFloor": 0,
-  "issuedAtEpoch": 1798437588,
-  "expiresAtEpoch": 1813989588,
+  "issuedAtEpoch": 1798460301,
+  "expiresAtEpoch": 1814012301,
   "models": [
     {
       "id": "mlx-community/Qwen3-4B-4bit",
@@ -98,7 +98,21 @@
         "text_refinement"
       ],
       "recommendedMinRAMGB": 8,
-      "notes": "經本機已登入之 Codex CLI (codex) 執行，零 API Key"
+      "notes": "經本機已登入之 Codex CLI (codex) 執行，零 API Key",
+      "cliCommand": "codex",
+      "reasoningEfforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max",
+        "ultra",
+        "persistent"
+      ],
+      "speedTiers": [
+        "fast"
+      ],
+      "speedParameter": "--service-tier priority"
     },
     {
       "id": "gpt-5.4",
@@ -109,7 +123,8 @@
         "text_refinement"
       ],
       "recommendedMinRAMGB": 8,
-      "notes": "經本機已登入之 Codex CLI (codex) 執行，零 API Key"
+      "notes": "經本機已登入之 Codex CLI (codex) 執行，零 API Key",
+      "cliCommand": "codex"
     },
     {
       "id": "claude-opus-5-5-high",
@@ -120,7 +135,15 @@
         "text_refinement"
       ],
       "recommendedMinRAMGB": 8,
-      "notes": "經本機已登入之 Claude Code (claude) 執行，零 API Key"
+      "notes": "經本機已登入之 Claude Code (claude) 執行，零 API Key",
+      "cliCommand": "claude",
+      "reasoningEfforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
     },
     {
       "id": "claude-sonnet-5-5-high",
@@ -131,7 +154,15 @@
         "text_refinement"
       ],
       "recommendedMinRAMGB": 8,
-      "notes": "經本機已登入之 Claude Code (claude) 執行，零 API Key"
+      "notes": "經本機已登入之 Claude Code (claude) 執行，零 API Key",
+      "cliCommand": "claude",
+      "reasoningEfforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
     },
     {
       "id": "gemini-4-carbon-high",
@@ -142,7 +173,16 @@
         "text_refinement"
       ],
       "recommendedMinRAMGB": 8,
-      "notes": "經本機已登入之 Antigravity CLI (agy) 執行，零 API Key"
+      "notes": "經本機已登入之 Antigravity CLI (agy) 執行，零 API Key",
+      "cliCommand": "agy",
+      "reasoningEfforts": [
+        "none",
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
     },
     {
       "id": "gemini-4-neon-xhigh",
@@ -153,18 +193,41 @@
         "text_refinement"
       ],
       "recommendedMinRAMGB": 8,
-      "notes": "經本機已登入之 Antigravity CLI (agy) 執行，零 API Key"
+      "notes": "經本機已登入之 Antigravity CLI (agy) 執行，零 API Key",
+      "cliCommand": "agy",
+      "reasoningEfforts": [
+        "none",
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
     },
     {
       "id": "grok-4",
-      "displayName": "Grok 4 (xAI・待官方 CLI 支援)",
+      "displayName": "Grok 4 (xAI・經本機 Grok Build CLI)",
       "runtime": "official_cloud_cli",
       "cloudProvider": "xai",
       "capabilities": [
         "text_refinement"
       ],
       "recommendedMinRAMGB": 8,
-      "notes": "待官方 CLI 支援（目前尚無可沿用訂閱額度之官方 CLI）"
+      "notes": "經本機已登入之 Grok Build CLI (grok) 執行，零 API Key；無頭模式 grok -p，唯讀隔離 --sandbox read-only",
+      "cliCommand": "grok",
+      "reasoningEfforts": [
+        "none",
+        "minimal",
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "speedTiers": [
+        "fast"
+      ],
+      "speedParameter": "-m <model>[fast=true]"
     }
   ]
 }
