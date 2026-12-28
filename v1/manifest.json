@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "seq": 1,
+  "disabledFloor": 0,
+  "issuedAtEpoch": 1798437588,
+  "expiresAtEpoch": 1813989588,
+  "models": [
+    {
+      "id": "mlx-community/Qwen3-4B-4bit",
+      "displayName": "Qwen3 4B (MLX 4-bit，適合 8 GB RAM)",
+      "runtime": "embedded_mlx",
+      "capabilities": [
+        "text_refinement"
+      ],
+      "recommendedMinRAMGB": 8,
+      "estimatedDownloadMB": 2350,
+      "huggingFaceRepoID": "mlx-community/Qwen3-4B-4bit",
+      "notes": "本機離線執行・App 內嵌 MLX"
+    },
+    {
+      "id": "mlx-community/Qwen3-8B-4bit",
+      "displayName": "Qwen3 8B (MLX 4-bit，適合 16 GB RAM)",
+      "runtime": "embedded_mlx",
+      "capabilities": [
+        "text_refinement"
+      ],
+      "recommendedMinRAMGB": 16,
+      "estimatedDownloadMB": 4650,
+      "huggingFaceRepoID": "mlx-community/Qwen3-8B-4bit",
+      "notes": "本機離線執行・App 內嵌 MLX 主力精煉模型"
+    },
+    {
+      "id": "mlx-community/Qwen3-14B-4bit",
+      "displayName": "Qwen3 14B (MLX 4-bit，適合 24 GB+ RAM)",
+      "runtime": "embedded_mlx",
+      "capabilities": [
+        "text_refinement"
+      ],
+      "recommendedMinRAMGB": 24,
+      "estimatedDownloadMB": 8200,
+      "huggingFaceRepoID": "mlx-community/Qwen3-14B-4bit",
+      "notes": "本機離線執行・高階統一記憶體推薦"
+    },
+    {
+      "id": "mlx-community/Qwen3-Embedding-0.6B-4bit-DWQ",
+      "displayName": "Qwen3-Embedding-0.6B (MLX 4-bit 語意向量，預設一併安裝)",
+      "runtime": "embedded_mlx",
+      "capabilities": [
+        "embedding"
+      ],
+      "recommendedMinRAMGB": 8,
+      "estimatedDownloadMB": 360,
+      "huggingFaceRepoID": "mlx-community/Qwen3-Embedding-0.6B-4bit-DWQ",
+      "notes": "預設隨本機 MLX 模型一併安裝，驅動 embeddings.sqlite 混合檢索"
+    },
+    {
+      "id": "Qwen/Qwen3-ASR-0.6B-MLX-4bit",
+      "displayName": "Qwen3-ASR 0.6B (MLX 輕量高速語音轉錄)",
+      "runtime": "embedded_mlx",
+      "capabilities": [
+        "asr"
+      ],
+      "recommendedMinRAMGB": 8,
+      "estimatedDownloadMB": 620,
+      "huggingFaceRepoID": "Qwen/Qwen3-ASR-0.6B-MLX-4bit",
+      "notes": "峰值約 1.0–1.4 GB RAM・本機離線 ASR"
+    },
+    {
+      "id": "Qwen/Qwen3-ASR-1.7B-MLX-4bit",
+      "displayName": "Qwen3-ASR 1.7B (MLX 高精度主力語音轉錄)",
+      "runtime": "embedded_mlx",
+      "capabilities": [
+        "asr"
+      ],
+      "recommendedMinRAMGB": 8,
+      "estimatedDownloadMB": 1650,
+      "huggingFaceRepoID": "Qwen/Qwen3-ASR-1.7B-MLX-4bit",
+      "notes": "峰值約 1.9–2.9 GB RAM・繁中口述精度主力"
+    },
+    {
+      "id": "mlx-community/whisper-large-v3-turbo-4bit",
+      "displayName": "MLX-Whisper Large v3 Turbo (4-bit 備選)",
+      "runtime": "embedded_mlx",
+      "capabilities": [
+        "asr"
+      ],
+      "recommendedMinRAMGB": 8,
+      "estimatedDownloadMB": 850,
+      "huggingFaceRepoID": "mlx-community/whisper-large-v3-turbo-4bit",
+      "notes": "MLX-Whisper／Whisper.cpp 備選引擎"
+    },
+    {
+      "id": "gpt-6.3-astra",
+      "displayName": "GPT-6.3 Astra (OpenAI・經本機 Codex CLI)",
+      "runtime": "official_cloud_cli",
+      "cloudProvider": "openai",
+      "capabilities": [
+        "text_refinement"
+      ],
+      "recommendedMinRAMGB": 8,
+      "notes": "經本機已登入之 Codex CLI (codex) 執行，零 API Key"
+    },
+    {
+      "id": "gpt-5.4",
+      "displayName": "GPT-5.4 (OpenAI・經本機 Codex CLI)",
+      "runtime": "official_cloud_cli",
+      "cloudProvider": "openai",
+      "capabilities": [
+        "text_refinement"
+      ],
+      "recommendedMinRAMGB": 8,
+      "notes": "經本機已登入之 Codex CLI (codex) 執行，零 API Key"
+    },
+    {
+      "id": "claude-opus-5-5-high",
+      "displayName": "Claude Opus 5.5 (Anthropic・經本機 Claude Code)",
+      "runtime": "official_cloud_cli",
+      "cloudProvider": "anthropic",
+      "capabilities": [
+        "text_refinement"
+      ],
+      "recommendedMinRAMGB": 8,
+      "notes": "經本機已登入之 Claude Code (claude) 執行，零 API Key"
+    },
+    {
+      "id": "claude-sonnet-5-5-high",
+      "displayName": "Claude Sonnet 5.5 (Anthropic・經本機 Claude Code)",
+      "runtime": "official_cloud_cli",
+      "cloudProvider": "anthropic",
+      "capabilities": [
+        "text_refinement"
+      ],
+      "recommendedMinRAMGB": 8,
+      "notes": "經本機已登入之 Claude Code (claude) 執行，零 API Key"
+    },
+    {
+      "id": "gemini-4-carbon-high",
+      "displayName": "Gemini Carbon (High) (Google・經本機 Antigravity CLI)",
+      "runtime": "official_cloud_cli",
+      "cloudProvider": "google",
+      "capabilities": [
+        "text_refinement"
+      ],
+      "recommendedMinRAMGB": 8,
+      "notes": "經本機已登入之 Antigravity CLI (agy) 執行，零 API Key"
+    },
+    {
+      "id": "gemini-4-neon-xhigh",
+      "displayName": "Gemini Neon (XHigh) (Google・經本機 Antigravity CLI)",
+      "runtime": "official_cloud_cli",
+      "cloudProvider": "google",
+      "capabilities": [
+        "text_refinement"
+      ],
+      "recommendedMinRAMGB": 8,
+      "notes": "經本機已登入之 Antigravity CLI (agy) 執行，零 API Key"
+    },
+    {
+      "id": "grok-4",
+      "displayName": "Grok 4 (xAI・待官方 CLI 支援)",
+      "runtime": "official_cloud_cli",
+      "cloudProvider": "xai",
+      "capabilities": [
+        "text_refinement"
+      ],
+      "recommendedMinRAMGB": 8,
+      "notes": "待官方 CLI 支援（目前尚無可沿用訂閱額度之官方 CLI）"
+    }
+  ]
+}
